@@ -1,0 +1,115 @@
+.git
+.env
+.DS_Store
+airflow_settings.yaml
+__pycache__/
+astro
+.venv
+.astro/standalone/
+.astro/worktrees/
+airflow-webserver.pid
+webserver_config.py
+airflow.cfg
+airflow.db
+.astro/*.local.yml
+.astro/*.local.yaml
+
+**/.astro/dbt_metadata.json
+**/.astro/*manifest*.slim.json
+
+# ==================================
+# PYTHON
+# ==================================
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# ==================================
+# ENTORNOS VIRTUALES
+# ==================================
+
+.venv/
+.venv-dbt/
+venv/
+env/
+
+# ==================================
+# DBT
+# ==================================
+
+**/target/
+**/logs/
+**/dbt_packages/
+**/.user.yml
+
+# ==================================
+# CREDENCIALES
+# ==================================
+
+.env
+.env.*
+!.env.example
+
+*.json
+*.pem
+*.key
+profiles.yml
+
+clave/
+credentials/
+secrets/
+
+# ==================================
+# AIRFLOW LOCAL
+# ==================================
+
+airflow.db
+airflow-webserver.pid
+airflow.cfg
+
+# ==================================
+# IDE
+# ==================================
+
+.vscode/
+.idea/
+
+# ==================================
+# SISTEMA
+# ==================================
+
+.DS_Store
+Thumbs.db
+
+# Entornos virtuales
+.venv/
+.venv-dbt/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# Archivos generados por dbt
+**/logs/
+**/target/
+**/dbt_packages/
+
+# Archivos temporales de Astro
+.astro/*.lock
+
+# Credenciales
+*.pem
+*.key
+*.json
+profiles.yml
+.env
+.env.*
+!.env.example
+clave/
+credentials/
+secrets/
+
+# Bases de datos locales
+*.db
